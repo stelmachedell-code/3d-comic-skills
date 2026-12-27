@@ -1,10 +1,15 @@
 # 3D Comic Skills
 
-A collection of independently maintained skills for 3D comic production.
+A collection of reusable skills and interactive tools for 3D comic production.
+
+## Try the demos
+
+- [3D Character Design Studio](https://stelmachedell-code.github.io/3d-comic-skills/demos/3d-character-design-studio.html) — build consistent character assets and model-sheet prompts from story materials.
+- [3D Prop Design Studio](https://stelmachedell-code.github.io/3d-comic-skills/demos/3d-prop-design-studio.html) — develop story-based prop assets, prompts, and composition directions.
 
 ## Skills
 
-- [`manju-3d-characters`](manju-3d-characters/SKILL.md): Character asset prompts and model-sheet workflows.
-- [`manju-3d-props`](manju-3d-props/SKILL.md): Prop asset prompts and composition workflows.
+- [`manju-3d-characters`](manju-3d-characters/SKILL.md): character asset prompts and model-sheet workflows.
+- [`manju-3d-props`](manju-3d-props/SKILL.md): prop asset prompts and composition workflows.
 
-Each skill's instructions and reference materials are in its directory. Original ZIP packages are in [`downloads/`](downloads/), and HTML page copies are in [`previews/`](previews/).
+Each skill's instructions and reference materials are in its directory. Original ZIP packages are available in [`downloads/`](downloads/).
