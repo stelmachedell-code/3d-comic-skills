@@ -33,6 +33,14 @@
     h1 { max-width: 800px; margin: 12px 0 18px; font-size: clamp(2.6rem, 7vw, 5rem); line-height: 1.03; letter-spacing: -.055em; }
     .intro { max-width: 720px; color: var(--muted); font-size: 1.13rem; }
     .intro strong { color: var(--ink); }
+    .samples { margin-top: 36px; }
+    .samples-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; margin-bottom: 14px; }
+    .samples-heading h2 { margin: 0; font-size: 1.12rem; }
+    .samples-heading span { color: var(--muted); font-size: .9rem; }
+    .sample-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+    .sample { overflow: hidden; margin: 0; border: 1px solid var(--line); border-radius: 15px; background: var(--surface); box-shadow: 0 8px 24px rgb(31 42 68 / 5%); }
+    .sample img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #fff; }
+    .sample figcaption { padding: 11px 13px; color: var(--muted); font-size: .86rem; font-weight: 650; }
     .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; margin-top: 46px; }
     .card { display: flex; flex-direction: column; min-height: 310px; padding: 30px; border: 1px solid var(--line); border-radius: 22px; background: var(--surface); box-shadow: 0 14px 40px rgb(31 42 68 / 7%); }
     .number { color: var(--accent); font-size: .84rem; font-weight: 800; letter-spacing: .12em; }
@@ -48,6 +56,7 @@
     footer { padding: 0 0 34px; color: var(--muted); font-size: .9rem; }
     @media (max-width: 700px) {
       main { padding-top: 42px; }
+      .sample-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .grid { grid-template-columns: 1fr; margin-top: 32px; }
       .card { min-height: 280px; padding: 24px; }
     }
@@ -59,6 +68,30 @@
     <div class="eyebrow">3D Comic Skills</div>
     <h1>Bring your characters and props to life.</h1>
     <p class="intro">Explore two interactive studios for <strong>3D comic production</strong>, built around practical, reusable creative skills. Open a demo to explore its workflow and tools.</p>
+    <section class="samples" aria-labelledby="samples-title">
+      <div class="samples-heading">
+        <h2 id="samples-title">Visual examples</h2>
+        <span>Selected images embedded in the original HTML demos</span>
+      </div>
+      <div class="sample-grid">
+        <figure class="sample">
+          <img src="./assets/showcase/character-male.webp" alt="Male 3D character model sheet with portrait, front, and back views" loading="lazy">
+          <figcaption>Character model sheet · male</figcaption>
+        </figure>
+        <figure class="sample">
+          <img src="./assets/showcase/character-female.webp" alt="Female 3D character model sheet with portrait, front, and back views" loading="lazy">
+          <figcaption>Character model sheet · female</figcaption>
+        </figure>
+        <figure class="sample">
+          <img src="./assets/showcase/prop-handheld-pouch.webp" alt="Folded-paper pouch displayed beside a hand for scale" loading="lazy">
+          <figcaption>Prop design · hand-scale pouch</figcaption>
+        </figure>
+        <figure class="sample">
+          <img src="./assets/showcase/prop-long-blade.webp" alt="Long-blade 3D prop on a white background" loading="lazy">
+          <figcaption>Prop design · long blade</figcaption>
+        </figure>
+      </div>
+    </section>
     <section class="grid" aria-label="Interactive demos">
       <article class="card">
         <div class="number">01 / CHARACTER DESIGN</div>
